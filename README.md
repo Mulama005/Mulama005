@@ -78,9 +78,10 @@ A web application for managing clients, matters, documents, calendars, time entr
 
 An Android app built with Kotlin and Jetpack Compose, connecting to the AyiyaCMS API for mobile access to core legal workflows.
 
-<!-- Add the Play Store, demo, or source URL here -->
-[Mobile app](<img width="131" height="299" alt="Screenshot 2026-12-01 195942" src="https://github.com/user-attachments/assets/9c68ab75-5c0a-4c6e-a5e7-cc302f028cf3" />
-)
+<img width="131" height="299" alt="Screenshot 2026-12-01 195942" src="https://github.com/user-attachments/assets/7721b26e-b085-4a50-b486-a5278ea1453a" />
+
+
+[Source code](https://github.com/Mulama005/AyiyaCMS/AyiyaMS)
 
 ---
 
