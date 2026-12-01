@@ -47,14 +47,14 @@ I'm a full stack developer interested in turning complex ideas into clean, depen
 
 ## `selected_projects`
 
-### 🧾 EddTechPos
+### 🧾 EddTechPOS
 **Point of sale and business management system**
 
 A product focused on streamlining sales and day-to-day business operations.
 
-<img src="<img width="640" height="318" alt="Screenshot 2026-12-01 194632" src="https://github.com/user-attachments/assets/516bebae-9f13-4eda-9f0e-34091460b0ca" />" alt="EddTechPos screenshot" width="700" />
+<img src="https://github.com/user-attachments/assets/516bebae-9f13-4eda-9f0e-34091460b0ca" alt="EddTechPOS checkout screen" width="700" />
 
-[Project link](https://eddtechpos.vercel.app)
+[Open EddTechPOS](https://eddtechpos.vercel.app)
 
 ---
 
@@ -68,10 +68,9 @@ A web application for managing clients, matters, documents, calendars, time entr
 - PostgreSQL database
 - Role-aware workflows for legal teams and clients
 
-<img src="<img width="640" height="317" alt="Screenshot 2026-12-01 195105" src="https://github.com/user-attachments/assets/1dd647b8-f77b-44b1-8ea1-e9df86483764" />
-" alt="EddTechPos screenshot" width="700" />
-[Web app](https://ayiya-cms.vercel.app/) · [Source code](https://github.com/Mulama005/AyiyaCMS)
+<img src="https://github.com/user-attachments/assets/1dd647b8-f77b-44b1-8ea1-e9df86483764" alt="AyiyaCMS web application screenshot" width="700" />
 
+[Open AyiyaCMS](https://ayiya-cms.vercel.app/) · [Source code](https://github.com/Mulama005/AyiyaCMS)
 ---
 
 ### 📱 AyiyaCMS — Mobile Application
@@ -80,7 +79,8 @@ A web application for managing clients, matters, documents, calendars, time entr
 An Android app built with Kotlin and Jetpack Compose, connecting to the AyiyaCMS API for mobile access to core legal workflows.
 
 <!-- Add the Play Store, demo, or source URL here -->
-[Mobile app](#)
+[Mobile app](<img width="131" height="299" alt="Screenshot 2026-12-01 195942" src="https://github.com/user-attachments/assets/9c68ab75-5c0a-4c6e-a5e7-cc302f028cf3" />
+)
 
 ---
 
