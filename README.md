@@ -23,11 +23,11 @@
 
 ## `whoami`
 
-I'm a full stack developer interested in turning complex ideas into clean, dependable software. I build web and mobile applications, e-commerce experiences, business tools, and the APIs and databases behind them.
+I'm a full stack developer interested in turning complex ideas into clean, dependable software. I build web and mobile applications, e-commerce experiences, business tools and the APIs and databases behind them.
 
 - Product-minded full stack development
 - E-commerce and business platforms
-- REST APIs, integrations, and backend systems
+- REST APIs, integrations and backend systems
 - Web and native Android experiences
 - Deployment, databases, and cloud infrastructure
 
@@ -79,7 +79,7 @@ A product focused on streamlining sales and day-to-day business operations.
 ### AyiyaCMS — Web Application
 **Legal practice management platform**
 
-A web application for managing clients, matters, documents, calendars, time entries, invoices, fee notes, and payments.
+A web application for managing clients, matters, documents, calendars, time entries, invoices, fee notes and payments.
 
 - React web client
 - ASP.NET Core API
