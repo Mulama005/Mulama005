@@ -33,32 +33,31 @@ I'm a full stack developer interested in turning complex ideas into clean, depen
 
 ---
 
-## `technology_stack`
+## Technology Stack
 
 <p align="center">
-  <strong>Frontend</strong><br/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <strong>FRONTEND</strong><br/>
+  <img src="https://img.shields.io/badge/React-149ECA?style=for-the-badge&logo=react&logoColor=white" alt="React" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/JavaScript-D6B600?style=for-the-badge&logo=javascript&logoColor=111111" alt="JavaScript" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
 </p>
 
 <p align="center">
-  <strong>Backend and data</strong><br/>
+  <strong>BACKEND AND DATA</strong><br/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/Flask-30363D?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
   <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET Core" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 </p>
 
 <p align="center">
-  <strong>Mobile and tools</strong><br/>
+  <strong>MOBILE AND TOOLS</strong><br/>
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
   <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=111111" alt="Android" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
 </p>
 
 ---
@@ -132,27 +131,36 @@ A web-based tool for organizing spare parts and inventory workflows.
 
 ---
 
-## `github_analytics`
+## GitHub
+
+<p align="center">
+  <a href="https://github.com/Mulama005?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore-My%20Repositories-161B22?style=for-the-badge&logo=github&logoColor=58A6FF" alt="Explore my repositories" />
+  </a>
+  <a href="https://github.com/Mulama005?tab=stars">
+    <img src="https://img.shields.io/badge/View-My%20Stars-161B22?style=for-the-badge&logo=github&logoColor=58A6FF" alt="View my starred repositories" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Mulama005">
+    <strong>See my contribution activity and pinned projects on GitHub</strong>
+  </a>
+</p>
 
 <details>
-  <summary><strong>View GitHub statistics</strong></summary>
+  <summary><strong>Explore my main technologies</strong></summary>
   <br/>
 
   <p align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=Mulama005&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&rank_icon=github" height="175" alt="GitHub statistics" />
-    <img src="https://streak-stats.demolab.com?user=Mulama005&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E" height="175" alt="GitHub contribution streak" />
+    <a href="https://github.com/Mulama005?tab=repositories&q=react">React projects</a>
+    ·
+    <a href="https://github.com/Mulama005?tab=repositories&q=python">Python projects</a>
+    ·
+    <a href="https://github.com/Mulama005?tab=repositories&q=kotlin">Kotlin projects</a>
+    ·
+    <a href="https://github.com/Mulama005?tab=repositories&q=postgres">PostgreSQL projects</a>
   </p>
-
-</details>
-
-<details>
-  <summary><strong>View top languages</strong></summary>
-  <br/>
-
-  <p align="center">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mulama005&layout=donut-vertical&langs_count=8&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" height="300" alt="Most used programming languages" />
-  </p>
-
 </details>
 
 ---
