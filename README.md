@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:020617,45:0f172a,100:2563eb&text=Mulama%20Bonventure&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%E2%80%A2%20WEB%20%E2%80%A2%20MOBILE%20%E2%80%A2%20CLOUD&descAlignY=59&descSize=17" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:020617,45:0f172a,100:2563eb&text=Mulama%20Bonventure&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%E2%80%A2%20WEB%20%E2%80%A2%20MOBILE%20%E2%80%A2%20CLOUD&descAlignY=59&descSize=17" alt="Mulama Bonventure — Full Stack Developer" />
 </p>
 
-<h1 align="center">Hey, I'm Mulama Bonventure 👋</h1>
+<h1 align="center">Mulama Bonventure</h1>
 
 <p align="center">
   <strong>Full Stack Developer building useful products for the real world.</strong><br/>
@@ -25,29 +25,47 @@
 
 I'm a full stack developer interested in turning complex ideas into clean, dependable software. I build web and mobile applications, e-commerce experiences, business tools, and the APIs and databases behind them.
 
-- 🧩 Product-minded full stack development
-- 🛒 E-commerce and business platforms
-- ⚙️ REST APIs, integrations, and backend systems
-- 📱 Web and native Android experiences
-- ☁️ Deployment, databases, and cloud infrastructure
+- Product-minded full stack development
+- E-commerce and business platforms
+- REST APIs, integrations, and backend systems
+- Web and native Android experiences
+- Deployment, databases, and cloud infrastructure
 
 ---
 
-## `toolbox`
+## `technology_stack`
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,ts,js,python,flask,postgres,kotlin, dotnet,html,css,git,github,vscode&perline=7" alt="Technology stack" />
+  <strong>Frontend</strong><br/>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
 </p>
 
 <p align="center">
-  <sub>Frontend · Backend · Mobile · Databases · Tooling</sub>
+  <strong>Backend and data</strong><br/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET Core" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+</p>
+
+<p align="center">
+  <strong>Mobile and tools</strong><br/>
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=111111" alt="Android" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
 </p>
 
 ---
 
 ## `selected_projects`
 
-### 🧾 EddTechPOS
+### EddTechPOS
 **Point of sale and business management system**
 
 A product focused on streamlining sales and day-to-day business operations.
@@ -58,7 +76,7 @@ A product focused on streamlining sales and day-to-day business operations.
 
 ---
 
-### ⚖️ AyiyaCMS — Web Application
+### AyiyaCMS — Web Application
 **Legal practice management platform**
 
 A web application for managing clients, matters, documents, calendars, time entries, invoices, fee notes, and payments.
@@ -71,21 +89,21 @@ A web application for managing clients, matters, documents, calendars, time entr
 <img src="https://github.com/user-attachments/assets/1dd647b8-f77b-44b1-8ea1-e9df86483764" alt="AyiyaCMS web application screenshot" width="700" />
 
 [Open AyiyaCMS](https://ayiya-cms.vercel.app/) · [Source code](https://github.com/Mulama005/AyiyaCMS)
+
 ---
 
-### 📱 AyiyaCMS — Mobile Application
+### AyiyaCMS — Mobile Application
 **Native Android companion for AyiyaCMS**
 
 An Android app built with Kotlin and Jetpack Compose, connecting to the AyiyaCMS API for mobile access to core legal workflows.
 
-<img width="131" height="299" alt="Screenshot 2026-12-01 195942" src="https://github.com/user-attachments/assets/7721b26e-b085-4a50-b486-a5278ea1453a" />
+<img width="131" height="299" alt="AyiyaCMS mobile application screenshot" src="https://github.com/user-attachments/assets/7721b26e-b085-4a50-b486-a5278ea1453a" />
 
-
-[Source code](https://github.com/Mulama005/AyiyaCMS/AyiyaMS)
+[Source code](https://github.com/Mulama005/AyiyaCMS/tree/main/AyiyaMS)
 
 ---
 
-### 🛍️ EDD Tech Accessories
+### EDD Tech Accessories
 **E-commerce for tech accessories**
 
 A modern online store for browsing and purchasing technology accessories.
@@ -96,7 +114,7 @@ A modern online store for browsing and purchasing technology accessories.
 
 ---
 
-### 🚘 Nyeka Motors
+### Nyeka Motors
 **Digital storefront for a car dealership**
 
 [Visit Nyeka Motors](https://nyekamotors.web.app/)
@@ -105,7 +123,7 @@ A modern online store for browsing and purchasing technology accessories.
 
 ---
 
-### 🔩 SparePartsWeb
+### SparePartsWeb
 **Spare parts inventory and management system**
 
 A web-based tool for organizing spare parts and inventory workflows.
@@ -114,21 +132,28 @@ A web-based tool for organizing spare parts and inventory workflows.
 
 ---
 
-## `github_stats`
+## `github_analytics`
 
-<p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mulama005&theme=tokyonight" alt="GitHub profile summary" />
-</p>
+<details>
+  <summary><strong>View GitHub statistics</strong></summary>
+  <br/>
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Mulama005&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-  <img width="49%" src="https://streak-stats.demolab.com?user=Mulama005&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</p>
+  <p align="center">
+    <img src="https://github-readme-stats.vercel.app/api?username=Mulama005&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&rank_icon=github" height="175" alt="GitHub statistics" />
+    <img src="https://streak-stats.demolab.com?user=Mulama005&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E" height="175" alt="GitHub contribution streak" />
+  </p>
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mulama005&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Mulama005&theme=tokyonight&utcOffset=3" alt="Productive time" />
-</p>
+</details>
+
+<details>
+  <summary><strong>View top languages</strong></summary>
+  <br/>
+
+  <p align="center">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mulama005&layout=donut-vertical&langs_count=8&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" height="300" alt="Most used programming languages" />
+  </p>
+
+</details>
 
 ---
 
@@ -147,9 +172,9 @@ A web-based tool for organizing spare parts and inventory workflows.
 </p>
 
 <p align="center">
-  <i>“Build with purpose. Keep learning. Ship what matters.”</i>
+  <i>Build with purpose. Keep learning. Ship what matters.</i>
 </p>
 
 <p align="center">
-  Thanks for stopping by!
+  Thanks for visiting my profile.
 </p>
