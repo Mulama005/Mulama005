@@ -168,7 +168,7 @@ A web-based tool for organizing spare parts and inventory workflows.
 
 <p align="center">
   <a href="https://github.com/Mulama005">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mulama005&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=bc8cff&area=true&hide_border=true" alt="Mulama Bonventure's GitHub contribution graph" width="100%" />
+    <img src="https://raw.githubusercontent.com/Mulama005/Mulama005/output/contributions.svg" alt="Mulama Bonventure's GitHub contribution graph" width="100%" />
   </a>
 </p>
 
