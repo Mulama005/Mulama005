@@ -1,152 +1,154 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0f172a,100:3b82f6&text=Mulama%20Bonventure&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Full%20Stack%20Developer%20|%20React%20|%20Flask%20|%20PostgreSQL&descAlignY=60&descSize=20" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:020617,45:0f172a,100:2563eb&text=Mulama%20Bonventure&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%E2%80%A2%20WEB%20%E2%80%A2%20MOBILE%20%E2%80%A2%20CLOUD&descAlignY=59&descSize=17" />
 </p>
 
-<h1 align="center">Hello , I'm Mulama Bonventure</h1>
-
-<h3 align="center">
-Full Stack Developer | React • Flask • PostgreSQL
-</h3>
+<h1 align="center">Hey, I'm Mulama Bonventure 👋</h1>
 
 <p align="center">
-Building scalable web applications, e-commerce platforms, and modern digital solutions.
+  <strong>Full Stack Developer building useful products for the real world.</strong><br/>
+  React · TypeScript · Python · Flask · PostgreSQL · Kotlin · ASP.NET Core
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Mulama005&label=Profile%20Views&color=0e75b6&style=flat" />
+  <a href="https://github.com/Mulama005">
+    <img src="https://komarev.com/ghpvc/?username=Mulama005&label=PROFILE%20VIEWS&color=2563eb&style=for-the-badge" alt="Profile views" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/5da913b1-8259-4c22-8421-e16e9e535d97" width="320" alt="Mulama Bonventure"/>
-</p>
-
----
-
-##  About Me
-
-* Full Stack Developer
-* Building e-commerce and business solutions
-* Backend development with Flask
-* Frontend development with React
-* Database design with PostgreSQL
-* Cloud deployment and DevOps
-* Passionate about solving real-world problems through technology
-
----
-
-## Tech Stack
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=react,js,python,flask,postgres,git,github,html,css,vscode" />
-
+  <img src="https://github.com/user-attachments/assets/5da913b1-8259-4c22-8421-e16e9e535d97" width="280" alt="Mulama Bonventure" />
 </p>
 
 ---
 
-## GitHub Statistics
+## `whoami`
 
-<h2 align="center">📊 GitHub Analytics</h2>
+I'm a full stack developer interested in turning complex ideas into clean, dependable software. I build web and mobile applications, e-commerce experiences, business tools, and the APIs and databases behind them.
 
-<p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mulama005&theme=tokyonight"/>
-</p>
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Mulama005&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github"/>
-  <img width="49%" src="https://streak-stats.demolab.com?user=Mulama005&theme=tokyonight&hide_border=true"/>
-</p>
-
-<p align="center">
-  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mulama005&theme=tokyonight"/>
-  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Mulama005&theme=tokyonight"/>
-  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Mulama005&theme=tokyonight&utcOffset=3"/>
-</p>
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mulama005&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Mulama005&theme=tokyonight"/>
-</p>
+- 🧩 Product-minded full stack development
+- 🛒 E-commerce and business platforms
+- ⚙️ REST APIs, integrations, and backend systems
+- 📱 Web and native Android experiences
+- ☁️ Deployment, databases, and cloud infrastructure
 
 ---
 
-## GitHub Streak
+## `toolbox`
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Mulama005&theme=tokyonight&hide_border=true" />
+  <img src="https://skillicons.dev/icons?i=react,ts,js,python,flask,postgres,kotlin, dotnet,html,css,git,github,vscode&perline=7" alt="Technology stack" />
+</p>
+
+<p align="center">
+  <sub>Frontend · Backend · Mobile · Databases · Tooling</sub>
 </p>
 
 ---
 
-## Activity Graph
+## `selected_projects`
+
+### 🧾 EddTechPos
+**Point of sale and business management system**
+
+A product focused on streamlining sales and day-to-day business operations.
+
+<img src="<img width="640" height="318" alt="Screenshot 2026-12-01 194632" src="https://github.com/user-attachments/assets/516bebae-9f13-4eda-9f0e-34091460b0ca" />" alt="EddTechPos screenshot" width="700" />
+
+[Project link](https://eddtechpos.vercel.app)
+
+---
+
+### ⚖️ AyiyaCMS — Web Application
+**Legal practice management platform**
+
+A web application for managing clients, matters, documents, calendars, time entries, invoices, fee notes, and payments.
+
+- React web client
+- ASP.NET Core API
+- PostgreSQL database
+- Role-aware workflows for legal teams and clients
+
+<img src="<img width="640" height="317" alt="Screenshot 2026-12-01 195105" src="https://github.com/user-attachments/assets/1dd647b8-f77b-44b1-8ea1-e9df86483764" />
+" alt="EddTechPos screenshot" width="700" />
+[Web app](https://ayiya-cms.vercel.app/) · [Source code](https://github.com/Mulama005/AyiyaCMS)
+
+---
+
+### 📱 AyiyaCMS — Mobile Application
+**Native Android companion for AyiyaCMS**
+
+An Android app built with Kotlin and Jetpack Compose, connecting to the AyiyaCMS API for mobile access to core legal workflows.
+
+<!-- Add the Play Store, demo, or source URL here -->
+[Mobile app](#)
+
+---
+
+### 🛍️ EDD Tech Accessories
+**E-commerce for tech accessories**
+
+A modern online store for browsing and purchasing technology accessories.
+
+[Visit EDD Tech Accessories](https://eddtechaccessories.web.app/)
+
+<img src="https://github.com/user-attachments/assets/29c2ca28-600c-4cf0-8fc8-f80b1767e021" alt="EDD Tech Accessories website preview" />
+
+---
+
+### 🚘 Nyeka Motors
+**Digital storefront for a car dealership**
+
+[Visit Nyeka Motors](https://nyekamotors.web.app/)
+
+<img src="https://github.com/user-attachments/assets/7b92be1e-69be-4590-a26b-894d83a7f753" alt="Nyeka Motors website preview" />
+
+---
+
+### 🔩 SparePartsWeb
+**Spare parts inventory and management system**
+
+A web-based tool for organizing spare parts and inventory workflows.
+
+<img src="https://github.com/user-attachments/assets/7758fc54-bc89-4eb1-a10f-902fe5218eb0" alt="SparePartsWeb preview" />
+
+---
+
+## `github_stats`
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mulama005&theme=tokyo-night&hide_border=true" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mulama005&theme=tokyonight" alt="GitHub profile summary" />
+</p>
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Mulama005&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+  <img width="49%" src="https://streak-stats.demolab.com?user=Mulama005&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</p>
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mulama005&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Mulama005&theme=tokyonight&utcOffset=3" alt="Productive time" />
 </p>
 
 ---
 
-## Featured Projects
-
-###  EDD Tech Accessories
-
-https://eddtechaccessories.web.app/
-
-Modern e-commerce platform for tech accessories.
-
-<img src="https://github.com/user-attachments/assets/29c2ca28-600c-4cf0-8fc8-f80b1767e021" />
-
----
-
-
-### Nyeka Motors
-
-https://nyekamotors.web.app/
-
-Modern e-commerce website for a car dealership.
-
-<img src="https://github.com/user-attachments/assets/7b92be1e-69be-4590-a26b-894d83a7f753" />
-
----
-
-### SparePartsWeb
-
-Spare parts inventory and management system.
-
-<img src="https://github.com/user-attachments/assets/7758fc54-bc89-4eb1-a10f-902fe5218eb0" />
-
----
-
-## Highlights
-
-* Multiple production-ready full-stack applications
-* Business websites and e-commerce platforms
-* PostgreSQL database architecture
-* REST API development with Flask
-* Cloud deployment and DevOps workflows
-
----
-
-## Connect With Me
+## `connect`
 
 <p align="center">
-
-<a href="mailto:bonimechii80@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<a href="linkedin.com/in/boni-linux-27799a2b0">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-</p>
-
----
-
-<p align="center">
-  <i>"Turning ideas into scalable software solutions."</i>
+  <a href="mailto:bonimechii80@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Let's%20talk-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://linkedin.com/in/boni-linux-27799a2b0">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/Mulama005">
+    <img src="https://img.shields.io/badge/GitHub-Follow-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
 </p>
 
 <p align="center">
- Thanks for visiting my profile!
+  <i>“Build with purpose. Keep learning. Ship what matters.”</i>
+</p>
+
+<p align="center">
+  Thanks for stopping by!
 </p>
